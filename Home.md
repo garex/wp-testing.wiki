@@ -1,1 +1,1 @@
-[WordPress support forum tags list]
+[WordPress support forum tags list](WordPress-support-forum-tags-list)
