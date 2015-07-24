@@ -1,1 +1,1 @@
-Welcome to the wp-testing wiki!
+[WordPress support forum tags list]
